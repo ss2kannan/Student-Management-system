@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>UserAuthAppo6</display-name>
+
+     
+  <!-- Student Servlet  -->
+    <servlet>
+        <servlet-name>StudentServlet</servlet-name>
+        <servlet-class>com.auth.StudentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentServlet</servlet-name>
+        <url-pattern>/StudentServlet</url-pattern>
+    </servlet-mapping>
+ 
+                           <!-- Student Dashboard Servlet -->
+   <servlet>
+      <servlet-name>StudentProfileServlet</servlet-name>
+      <servlet-class>com.auth.StudentProfileServlet</servlet-class>
+    </servlet>
+    
+     <servlet-mapping>
+       <servlet-name>StudentProfileServlet</servlet-name>
+           <url-pattern>/StudentProfileServlet</url-pattern>
+     </servlet-mapping>
+    <servlet>
+    
+    
+      <servlet-name>StudentMessageServlet</servlet-name>
+      <servlet-class>com.auth.StudentMessageServlet</servlet-class>
+    </servlet>
+    
+     <servlet-mapping>
+       <servlet-name>StudentMessageServlet</servlet-name>
+           <url-pattern>/StudentMessageServlet</url-pattern>
+     </servlet-mapping>
+ 
+ 
+   <servlet>
+        <servlet-name>StudentNoticeServlet</servlet-name>
+        <servlet-class>com.auth.StudentNoticeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentNoticeServlet</servlet-name>
+        <url-pattern>/StudentNoticeServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    
+    
+     <servlet>
+        <servlet-name>StudentAssignmentServlet</servlet-name>
+        <servlet-class>com.auth.StudentAssignmentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentAssignmentServlet</servlet-name>
+        <url-pattern>/StudentAssignmentServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    
+    
+    
+    
+    
+                             <!-- Admin Servlet  -->
+ 
+    <servlet>
+      <servlet-name>AdminServlet</servlet-name>
+      <servlet-class>com.auth.AdminServlet</servlet-class>
+    </servlet>
+    
+     <servlet-mapping>
+       <servlet-name>AdminServlet</servlet-name>
+           <url-pattern>/AdminServlet</url-pattern>
+     </servlet-mapping>
+     
+                                 <!-- Admin Dashboard  -->
+                                 
+     <servlet>
+       <servlet-name>AdminViewStudentsServlet</servlet-name>
+       <servlet-class>com.auth.AdminViewStudentsServlet</servlet-class>
+    </servlet>
+    
+     <servlet-mapping>
+       <servlet-name>AdminViewStudentsServlet</servlet-name>
+           <url-pattern>/AdminViewStudentsServlet</url-pattern>
+     </servlet-mapping>
+     
+                                <!-- Edit student Register  -->
+     <servlet>
+        <servlet-name>AdminEditStudentServlet</servlet-name>
+        <servlet-class>com.auth.AdminEditStudentServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+         <servlet-name>AdminEditStudentServlet</servlet-name>
+         <url-pattern>/AdminEditStudentServlet</url-pattern>
+     </servlet-mapping>
+                                 
+           
+                                <!-- Delete student details  -->
+           
+      <servlet>
+        <servlet-name>AdminDeleteStudentServlet</servlet-name>
+         <servlet-class>com.auth.AdminDeleteStudentServlet</servlet-class>
+    </servlet>     
+
+    <servlet-mapping>
+        <servlet-name>AdminDeleteStudentServlet</servlet-name>
+        <url-pattern>/AdminDeleteStudentServlet</url-pattern>
+    </servlet-mapping>   
+             
+                                 
+                                 
+                                 
+                                 <!-- Upload Meessage for Separate Student  -->
+    <servlet>
+      <servlet-name>AdminUploadMessageServlet</servlet-name>
+      <servlet-class>com.auth.AdminUploadMessageServlet</servlet-class>
+    </servlet>
+    
+     <servlet-mapping>
+       <servlet-name>AdminUploadMessageServlet</servlet-name>
+           <url-pattern>/AdminUploadMessageServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+                                <!--  Notice Board  for all Students -->
+     
+    <servlet>
+        <servlet-name>AdminNoticeServlet</servlet-name>
+        <servlet-class>com.auth.AdminNoticeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminNoticeServlet</servlet-name>
+        <url-pattern>/AdminNoticeServlet</url-pattern>
+    </servlet-mapping>
+    
+ 
+                           <!-- Admin Details {Profile + Password Update} -->
+	<servlet>
+	    <servlet-name>AdminDetailsServlet</servlet-name>
+	    <servlet-class>com.auth.AdminDetailsServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>AdminDetailsServlet</servlet-name>
+	    <url-pattern>/AdminDetailsServlet</url-pattern>
+	</servlet-mapping>
+	  
+    
+    
+    
+    
+    
+  
+        <!-- Welcome page -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+  
+</web-app>
